@@ -1,0 +1,10 @@
+PasoFit Android APK Placeholder
+==============================
+
+Este es un archivo temporal que sirve como marcador de posición para la descarga de PasoFit.
+
+Para habilitar la descarga de tu aplicación móvil real en tu teléfono:
+1. Sigue las instrucciones detalladas en el archivo INSTRUCCIONES_APK.md que he creado en la raíz de tu proyecto.
+2. Compila la app usando Android Studio para generar el archivo APK real.
+3. Copia el archivo APK real generado (usualmente app-debug.apk o app-release.apk) a esta carpeta (public/) y renombralo como "pasofit.apk".
+4. ¡Listo! Cualquier usuario que visite tu sitio web y presione "Descargar APK Directo" obtendrá tu aplicación móvil real.
